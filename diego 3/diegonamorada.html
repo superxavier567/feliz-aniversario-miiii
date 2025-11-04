@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 Feliz Aniversário, Mii! 🎂</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="card-container">
+        <header>
+            <h1 class="title">Parabéns, Mii!</h1>
+        </header>
+
+        <section class="message">
+            <div class="baloon-group">
+                <span class="baloon">🎈</span>
+                <span class="baloon">🎁</span>
+                <span class="baloon">💖</span>
+            </div>
+            
+            <h2>🎉 Feliz Aniversário! 🎉</h2>
+            <p>Mii, hoje o dia é todo seu! Que a sua vida seja sempre doce, colorida e cheia de momentos mágicos.</p>
+            <p>Você é uma pessoa **incrível**, com um coração gigante. Espero que todos os seus sonhos se realizem e que este novo ciclo seja repleto de **alegrias, amor e muita paz**!</p>
+            <p>Com todo o carinho,</p>
+            <p class="signature">Seu admirador secreto (ou nem tanto assim 😉)</p>
+            
+            <div class="baloon-group">
+                <span class="baloon">🎂</span>
+                <span class="baloon">🌟</span>
+                <span class="baloon">🥳</span>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Feito com amor e carinho só para você. ❤️</p>
+        </footer>
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aniversário - Presente Especial</title>
+    <style>
+        /* Importação de uma fonte bonita (opcional, mas melhora o visual) */
+        @import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap'); 
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #e8a9b1; /* Cor #e8a9b1 mantida */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Elementos adicionados: corações flutuantes e notas musicais */
+        .floating-hearts {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .heart {
+            position: absolute;
+            font-size: 20px;
+            color: #E91E63;
+            animation: floatUp 6s linear infinite;
+            opacity: 0.6;
+        }
+
+        .note {
+            position: absolute;
+            font-size: 18px;
+            color: #C71585;
+            animation: floatUp 8s linear infinite;
+            opacity: 0.5;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.6;
+            }
+            90% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .container {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .gif-container {
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            box-shadow: 0 10px 25px rgba(232, 169, 177, 0.3);
+            margin-bottom: 20px;
+        }
+
+        .gif-container:hover {
+            transform: scale(1.05);
+        }
+
+        .record-gif {
+            width: auto;
+            height: auto;
+            max-width: 100%;
+            max-height: 50vh;
+        }
+
+        /* Mini player YouTube visível e compacto (Se estiver usando) */
+        .youtube-player {
+            width: 300px;
+            height: 200px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(233, 30, 99, 0.3);
+            margin-top: 10px;
+            z-index: 3;
+        }
+
+        /* Mensagem */
+        .message {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 10;
+            flex-direction: column;
+        }
+
+        .message-content {
+            background-color: #e8a9b1;
+            padding: 40px;
+            border-radius: 20px;
+            max-width: 500px;
+            text-align: center;
+            box-shadow: 0 0 30px rgba(232, 169, 177, 0.5);
+            animation: fadeIn 0.5s ease;
+            border: 1px solid rgba(232, 169, 177, 0.5);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        /* ESTILO DO TÍTULO MODIFICADO PARA LETRA MAIS BONITA */
+        .message h1 {
+            color: #E91E63;
+            font-size: 45px; /* Aumentei para dar destaque */
+            margin-bottom: 20px;
+            /* Adicionei 'Pacifico' como opção de fonte de caligrafia */
+            font-family: 'Pacifico', 'Brush Script MT', cursive; 
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1); /* Sombra suave */
+        }
+
+        .message p {
+            color: #C71585;
+            font-size: 18px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .close-btn {
+            background-color: #E91E63;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+
+        .close-btn:hover {
+            background-color: #C71585;
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-hearts">
+        </div>
+
+    <div class="container">
+        <div class="gif-container" onclick="showMessage()">
+            <img src="https://gifdb.com/images/thumbnail/spinning-vinyl-aesthetic-pink-vjcddbdtndlxzvzq.gif" class="record-gif" alt="Vinil Girando">
+        </div>
+
+        </div>
+
+    <div class="message" id="message">
+        <div class="message-content">
+            <h1>Feliz Aniversário Mii! ❤️</h1> 
+            <p>Desde que te conheci no ano passado, tudo ficou diferente de um jeito bom. Eu amo conversar com você, amo estar perto, e cada momento contigo é especial pra mim. Você sempre me faz sorrir, mesmo quando eu tô meio mal, e isso é algo que eu nunca vou esquecer.
+
+Você tem um jeitinho único, que me encanta toda hora, e eu sou muito feliz por ter te conhecido. Espero que seu dia seja incrível, cheio de risadas, carinho e tudo que te faz bem. Você merece o mundo, Mii 💫
+
+Te amo muito 💙✨ 💿</p>
+            <button class="close-btn" onclick="hideMessage()">Fechar e Voltar à Música</button>
+        </div>
+    </div>
+
+    <script>
+        // Gerar corações e notas flutuantes
+        function createFloatingElement(char, className, delay) {
+            const element = document.createElement('div');
+            element.innerHTML = char;
+            element.className = className;
+            element.style.left = Math.random() * 100 + '%';
+            element.style.animationDelay = delay + 's';
+            document.querySelector('.floating-hearts').appendChild(element);
+
+            // Remove após animação
+            setTimeout(() => {
+                element.remove();
+            }, 8000);
+        }
+
+        // Inicia elementos flutuantes
+        setInterval(() => {
+            createFloatingElement('❤️', 'heart', Math.random() * 3);
+            createFloatingElement('💕', 'heart', Math.random() * 3);
+            createFloatingElement('♪', 'note', Math.random() * 4);
+        }, 2000);
+
+        function showMessage() {
+            document.getElementById('message').style.display = 'flex';
+        }
+
+        function hideMessage() {
+            document.getElementById('message').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

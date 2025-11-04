@@ -1,0 +1,108 @@
+/* Importando fontes fofas do Google Fonts */
+/* "Pacifico" para o título e "Quicksand" para o texto */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;700&display=swap');
+
+body {
+    background-color: #f7e1ff; /* Um lilás bem clarinho e fofo */
+    font-family: 'Quicksand', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    background-image: radial-gradient(#ffffff 1px, transparent 1px), radial-gradient(#ffffff 1px, transparent 1px);
+    background-size: 20px 20px; /* Efeito de poá/pontinhos brancos no fundo */
+    animation: fadein 2s;
+}
+
+@keyframes fadein {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+.card-container {
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(188, 143, 143, 0.2);
+    max-width: 600px;
+    width: 100%;
+    padding: 30px;
+    text-align: center;
+    border: 5px solid #ff99cc; /* Borda rosa vibrante */
+    position: relative;
+    overflow: hidden;
+}
+
+.title {
+    font-family: 'Pacifico', cursive;
+    color: #ff69b4; /* Rosa Choque */
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px #ffe4e1; /* Sombra suave */
+    animation: pulse 1.5s infinite alternate;
+}
+
+@keyframes pulse {
+    from { transform: scale(1); }
+    to   { transform: scale(1.03); }
+}
+
+.message h2 {
+    color: #ff99cc; /* Rosa mais claro */
+    font-size: 2em;
+    margin-top: 0;
+}
+
+.message p {
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+.message p strong {
+    color: #e91e63; /* Vermelho mais intenso para destaque */
+    font-weight: 700;
+}
+
+.signature {
+    font-family: 'Pacifico', cursive;
+    font-size: 1.5em;
+    margin-top: 30px;
+    color: #5d3f6a; /* Cor roxa escura */
+}
+
+.baloon-group {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+
+.baloon {
+    font-size: 2.5em;
+    animation: float 4s ease-in-out infinite;
+    display: inline-block;
+}
+
+.baloon:nth-child(1) { animation-delay: 0s; color: #ffeb3b; } /* Amarelo */
+.baloon:nth-child(2) { animation-delay: 0.5s; color: #9c27b0; } /* Roxo */
+.baloon:nth-child(3) { animation-delay: 1s; color: #f44336; } /* Vermelho */
+.baloon:nth-child(4) { animation-delay: 1.5s; color: #2196f3; } /* Azul */
+.baloon:nth-child(5) { animation-delay: 2s; color: #4caf50; } /* Verde */
+.baloon:nth-child(6) { animation-delay: 2.5s; color: #ff9800; } /* Laranja */
+
+
+@keyframes float {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(2deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+.footer {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px dashed #ffb6c1; /* Linha divisória fofa */
+    color: #888;
+    font-size: 0.9em;
+}
